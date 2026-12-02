@@ -1,0 +1,143 @@
+﻿category,rank,not_shown_because,player_1,player_2,account_id_1,account_id_2,lanes,games,wins,draws,losses,win_rate,usual_lane,stomps,avg_nw_lead_8,last_month_lanes,last_month_games,last_month_win_rate
+Laner,1,,Jorel,,26852904,,53,,39,0,14,73.6,Safe lane,7,576,40,,65.0
+Laner,2,,Poppmaister6000,,28064250,,51,,34,0,17,66.7,Safe lane,5,326,37,,54.1
+Laner,3,,Maakep,,29838178,,53,,32,0,21,60.4,Mid,2,281,40,,61.5
+Laner,4,,Haj,,54437353,,57,,34,0,23,59.6,Offlane,2,203,24,,37.5
+Laner,,fewer than 20 lanes,73FF,,129136138,,9,,5,0,4,55.6,Safe lane,0,-3,9,,22.2
+Laner,,fewer than 20 lanes; lane win rate under 51%,Mbar Spirit,,14247969,,19,,9,0,10,47.4,Offlane,0,-183,3,,33.3
+Laner,,lane win rate under 51%,bUxU,,1089531,,33,,15,0,18,45.5,Mid,1,69,24,,62.5
+Laner,,fewer than 20 lanes; lane win rate under 51%,Dr. Fornicator the Ammar,,67437622,,11,,5,0,6,45.5,Offlane,0,207,7,,42.9
+Laner,,lane win rate under 51%,capx,,110849519,,21,,9,0,12,42.9,Safe lane,0,-165,3,,66.7
+Laner,,fewer than 20 lanes; lane win rate under 51%,Clam,,50815396,,19,,8,0,11,42.1,Safe lane,0,-7,6,,83.3
+Laner,,fewer than 20 lanes; lane win rate under 51%,MY_NAME_JEFF_666,,90866054,,9,,3,0,6,33.3,Safe lane,0,-222,10,,60.0
+Laner,,lane win rate under 51%,I'll take you to the candyworks,,81955501,,38,,12,0,26,31.6,Offlane,0,-399,17,,29.4
+Laner,,lane win rate under 51%,Fidel Castro,,80768476,,20,,5,0,15,25.0,Offlane,0,-832,2,,0.0
+Laner,,fewer than 20 lanes; lane win rate under 51%,normalfrog,,47283767,,2,,0,0,2,0.0,Offlane,0,-2174,14,,57.1
+Lane partners,1,,Jorel,Poppmaister6000,26852904,28064250,26,,21,0,5,80.8,Safe lane,4,675,19,,57.9
+Lane partners,2,,Maakep,Haj,29838178,54437353,7,,5,0,2,71.4,Offlane,1,626,2,,100.0
+Lane partners,3,,Mbar Spirit,Haj,14247969,54437353,7,,5,0,2,71.4,Offlane,0,295,2,,50.0
+Lane partners,4,,Haj,Dr. Fornicator the Ammar,54437353,67437622,5,,3,0,2,60.0,Offlane,0,405,,,
+Lane partners,,fewer than 5 lanes,Jorel,Haj,26852904,54437353,3,,3,0,0,100.0,Safe lane,0,1070,1,,100.0
+Lane partners,,fewer than 5 lanes,Poppmaister6000,Maakep,28064250,29838178,3,,3,0,0,100.0,Safe lane,0,698,3,,33.3
+Lane partners,,fewer than 5 lanes,bUxU,Jorel,1089531,26852904,2,,2,0,0,100.0,Safe lane,1,1903,,,
+Lane partners,,fewer than 5 lanes,Clam,Haj,50815396,54437353,2,,2,0,0,100.0,Offlane,0,1025,1,,0.0
+Lane partners,,fewer than 5 lanes,bUxU,Mbar Spirit,1089531,14247969,1,,1,0,0,100.0,Offlane,0,1761,,,
+Lane partners,,fewer than 5 lanes,bUxU,Haj,1089531,54437353,1,,1,0,0,100.0,Offlane,0,423,,,
+Lane partners,,fewer than 5 lanes,Clam,73FF,50815396,129136138,1,,1,0,0,100.0,Safe lane,0,632,,,
+Lane partners,,fewer than 5 lanes,Clam,I'll take you to the candyworks,50815396,81955501,1,,1,0,0,100.0,Offlane,0,1532,,,
+Lane partners,,fewer than 5 lanes,Haj,Fidel Castro,54437353,80768476,1,,1,0,0,100.0,Offlane,0,251,1,,0.0
+Lane partners,,fewer than 5 lanes,Jorel,I'll take you to the candyworks,26852904,81955501,1,,1,0,0,100.0,Safe lane,0,282,,,
+Lane partners,,fewer than 5 lanes,Jorel,capx,26852904,110849519,1,,1,0,0,100.0,Safe lane,0,767,,,
+Lane partners,,fewer than 5 lanes,Maakep,capx,29838178,110849519,1,,1,0,0,100.0,Safe lane,0,524,,,
+Lane partners,,fewer than 5 lanes,Mbar Spirit,Poppmaister6000,14247969,28064250,1,,1,0,0,100.0,Offlane,0,537,1,,0.0
+Lane partners,,fewer than 5 lanes,Haj,73FF,54437353,129136138,3,,2,0,1,66.7,Offlane,0,-456,,,
+Lane partners,,fewer than 5 lanes,Jorel,Maakep,26852904,29838178,3,,2,0,1,66.7,Safe lane,1,562,4,,75.0
+Lane partners,,fewer than 5 lanes,Poppmaister6000,capx,28064250,110849519,3,,2,0,1,66.7,Safe lane,0,-69,,,
+Lane partners,,lane win rate under 51%,Poppmaister6000,Haj,28064250,54437353,8,,4,0,4,50.0,Offlane,1,429,4,,75.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Jorel,73FF,26852904,129136138,4,,2,0,2,50.0,Safe lane,0,206,4,,25.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Poppmaister6000,Fidel Castro,28064250,80768476,4,,2,0,2,50.0,Safe lane,0,-944,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,bUxU,I'll take you to the candyworks,1089531,81955501,2,,1,0,1,50.0,Offlane,0,-127,1,,100.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Fidel Castro,I'll take you to the candyworks,80768476,81955501,2,,1,0,1,50.0,Offlane,0,-636,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,I'll take you to the candyworks,MY_NAME_JEFF_666,81955501,90866054,2,,1,0,1,50.0,Safe lane,0,72,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Jorel,Dr. Fornicator the Ammar,26852904,67437622,2,,1,0,1,50.0,Offlane,0,712,1,,0.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Jorel,Clam,26852904,50815396,2,,1,0,1,50.0,Safe lane,0,-98,5,,100.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Maakep,Clam,29838178,50815396,2,,1,0,1,50.0,Safe lane,0,-207,,,
+Lane partners,,lane win rate under 51%,Haj,I'll take you to the candyworks,54437353,81955501,9,,4,0,5,44.4,Offlane,0,-170,8,,25.0
+Lane partners,,lane win rate under 51%,Mbar Spirit,Maakep,14247969,29838178,5,,2,0,3,40.0,Offlane,0,-98,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Haj,capx,54437353,110849519,3,,1,0,2,33.3,Offlane,0,334,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Clam,capx,50815396,110849519,4,,1,0,3,25.0,Safe lane,0,-87,,,
+Lane partners,,lane win rate under 51%,Clam,Fidel Castro,50815396,80768476,5,,1,0,4,20.0,Offlane,0,119,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Maakep,I'll take you to the candyworks,29838178,81955501,3,,0,0,3,0.0,Offlane,0,-899,3,,0.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Poppmaister6000,I'll take you to the candyworks,28064250,81955501,3,,0,0,3,0.0,Offlane,0,-1054,2,,50.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Mbar Spirit,I'll take you to the candyworks,14247969,81955501,2,,0,0,2,0.0,Offlane,0,-1042,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,normalfrog,Haj,47283767,54437353,2,,0,0,2,0.0,Offlane,0,-2174,1,,0.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,bUxU,Maakep,1089531,29838178,1,,0,0,1,0.0,Offlane,0,-42,1,,100.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,bUxU,73FF,1089531,129136138,1,,0,0,1,0.0,Offlane,0,-113,1,,0.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,bUxU,Fidel Castro,1089531,80768476,1,,0,0,1,0.0,Offlane,0,-2426,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,bUxU,Dr. Fornicator the Ammar,1089531,67437622,1,,0,0,1,0.0,Safe lane,0,-1014,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,I'll take you to the candyworks,capx,81955501,110849519,1,,0,0,1,0.0,Offlane,0,-953,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Jorel,MY_NAME_JEFF_666,26852904,90866054,1,,0,0,1,0.0,Safe lane,0,-568,1,,100.0
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Jorel,Fidel Castro,26852904,80768476,1,,0,0,1,0.0,Safe lane,0,-2262,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Maakep,MY_NAME_JEFF_666,29838178,90866054,1,,0,0,1,0.0,Offlane,0,-69,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Mbar Spirit,Clam,14247969,50815396,1,,0,0,1,0.0,Safe lane,0,-2457,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Mbar Spirit,capx,14247969,110849519,1,,0,0,1,0.0,Safe lane,0,-2421,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Mbar Spirit,MY_NAME_JEFF_666,14247969,90866054,1,,0,0,1,0.0,Safe lane,0,-388,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,MY_NAME_JEFF_666,capx,90866054,110849519,1,,0,0,1,0.0,Safe lane,0,-342,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Poppmaister6000,Clam,28064250,50815396,1,,0,0,1,0.0,Offlane,0,-510,,,
+Lane partners,,fewer than 5 lanes; lane win rate under 51%,Poppmaister6000,Dr. Fornicator the Ammar,28064250,67437622,1,,0,0,1,0.0,Offlane,0,-637,2,,50.0
+Duo,1,,Clam,Haj,50815396,54437353,,10,7,,3,70.0,,,,,5,40.0
+Duo,2,,Mbar Spirit,Clam,14247969,50815396,,11,7,,4,63.6,,,,,1,0.0
+Duo,3,,Haj,Fidel Castro,54437353,80768476,,11,7,,4,63.6,,,,,1,100.0
+Duo,4,,Jorel,Maakep,26852904,29838178,,28,17,,11,60.7,,,,,29,58.6
+Duo,5,,Jorel,Fidel Castro,26852904,80768476,,12,7,,5,58.3,,,,,2,100.0
+Duo,,fewer than 10 games,Jorel,normalfrog,26852904,47283767,,2,2,,0,100.0,,,,,11,54.5
+Duo,,fewer than 10 games,Maakep,normalfrog,29838178,47283767,,2,2,,0,100.0,,,,,9,77.8
+Duo,,fewer than 10 games,normalfrog,Haj,47283767,54437353,,2,2,,0,100.0,,,,,4,75.0
+Duo,,fewer than 10 games,Poppmaister6000,normalfrog,28064250,47283767,,2,2,,0,100.0,,,,,12,58.3
+Duo,,fewer than 10 games,Mbar Spirit,MY_NAME_JEFF_666,14247969,90866054,,1,1,,0,100.0,,,,,,
+Duo,,fewer than 10 games,MY_NAME_JEFF_666,capx,90866054,110849519,,1,1,,0,100.0,,,,,,
+Duo,,fewer than 10 games,Poppmaister6000,73FF,28064250,129136138,,1,1,,0,100.0,,,,,5,20.0
+Duo,,fewer than 10 games,Jorel,Dr. Fornicator the Ammar,26852904,67437622,,7,5,,2,71.4,,,,,6,66.7
+Duo,,fewer than 10 games,I'll take you to the candyworks,MY_NAME_JEFF_666,81955501,90866054,,6,4,,2,66.7,,,,,2,50.0
+Duo,,fewer than 10 games,Jorel,Clam,26852904,50815396,,6,4,,2,66.7,,,,,6,33.3
+Duo,,fewer than 10 games,bUxU,capx,1089531,110849519,,3,2,,1,66.7,,,,,1,100.0
+Duo,,fewer than 10 games,Dr. Fornicator the Ammar,I'll take you to the candyworks,67437622,81955501,,3,2,,1,66.7,,,,,,
+Duo,,fewer than 10 games,Fidel Castro,73FF,80768476,129136138,,3,2,,1,66.7,,,,,2,100.0
+Duo,,fewer than 10 games,Clam,Fidel Castro,50815396,80768476,,8,5,,3,62.5,,,,,,
+Duo,,fewer than 10 games,Fidel Castro,capx,80768476,110849519,,5,3,,2,60.0,,,,,,
+Duo,,fewer than 10 games,Jorel,MY_NAME_JEFF_666,26852904,90866054,,5,3,,2,60.0,,,,,2,50.0
+Duo,,fewer than 10 games,Maakep,Dr. Fornicator the Ammar,29838178,67437622,,5,3,,2,60.0,,,,,5,60.0
+Duo,,not in top 5,Mbar Spirit,Haj,14247969,54437353,,14,8,,6,57.1,,,,,2,100.0
+Duo,,fewer than 10 games,bUxU,Clam,1089531,50815396,,7,4,,3,57.1,,,,,,
+Duo,,fewer than 10 games,bUxU,Fidel Castro,1089531,80768476,,7,4,,3,57.1,,,,,,
+Duo,,fewer than 10 games,Clam,capx,50815396,110849519,,7,4,,3,57.1,,,,,2,0.0
+Duo,,fewer than 10 games,Jorel,capx,26852904,110849519,,7,4,,3,57.1,,,,,3,33.3
+Duo,,not in top 5,bUxU,Maakep,1089531,29838178,,16,9,,7,56.2,,,,,12,58.3
+Duo,,not in top 5,bUxU,Haj,1089531,54437353,,18,10,,8,55.6,,,,,6,66.7
+Duo,,fewer than 10 games,Fidel Castro,I'll take you to the candyworks,80768476,81955501,,9,5,,4,55.6,,,,,,
+Duo,,not in top 5,Maakep,Haj,29838178,54437353,,38,21,,17,55.3,,,,,20,70.0
+Duo,,not in top 5,Poppmaister6000,Fidel Castro,28064250,80768476,,11,6,,5,54.5,,,,,,
+Duo,,not in top 5,Mbar Spirit,Maakep,14247969,29838178,,17,9,,8,52.9,,,,,3,66.7
+Duo,,not in top 5,Jorel,I'll take you to the candyworks,26852904,81955501,,20,10,,10,50.0,,,,,10,70.0
+Duo,,not in top 5,Maakep,Clam,29838178,50815396,,12,6,,6,50.0,,,,,4,50.0
+Duo,,fewer than 10 games,I'll take you to the candyworks,capx,81955501,110849519,,8,4,,4,50.0,,,,,2,0.0
+Duo,,fewer than 10 games,bUxU,73FF,1089531,129136138,,6,3,,3,50.0,,,,,3,33.3
+Duo,,fewer than 10 games,bUxU,Mbar Spirit,1089531,14247969,,6,3,,3,50.0,,,,,,
+Duo,,fewer than 10 games,Clam,I'll take you to the candyworks,50815396,81955501,,6,3,,3,50.0,,,,,4,50.0
+Duo,,fewer than 10 games,Maakep,MY_NAME_JEFF_666,29838178,90866054,,4,2,,2,50.0,,,,,,
+Duo,,fewer than 10 games,Maakep,73FF,29838178,129136138,,4,2,,2,50.0,,,,,7,57.1
+Duo,,fewer than 10 games,Mbar Spirit,I'll take you to the candyworks,14247969,81955501,,4,2,,2,50.0,,,,,,
+Duo,,fewer than 10 games,Mbar Spirit,capx,14247969,110849519,,4,2,,2,50.0,,,,,,
+Duo,,fewer than 10 games,capx,73FF,110849519,129136138,,2,1,,1,50.0,,,,,,
+Duo,,fewer than 10 games,Clam,73FF,50815396,129136138,,2,1,,1,50.0,,,,,,
+Duo,,fewer than 10 games,Dr. Fornicator the Ammar,MY_NAME_JEFF_666,67437622,90866054,,2,1,,1,50.0,,,,,,
+Duo,,fewer than 10 games,Haj,MY_NAME_JEFF_666,54437353,90866054,,2,1,,1,50.0,,,,,,
+Duo,,fewer than 10 games,Mbar Spirit,Fidel Castro,14247969,80768476,,2,1,,1,50.0,,,,,,
+Duo,,fewer than 10 games,Poppmaister6000,MY_NAME_JEFF_666,28064250,90866054,,2,1,,1,50.0,,,,,1,0.0
+Duo,,not in top 5,bUxU,Jorel,1089531,26852904,,21,10,,11,47.6,,,,,12,58.3
+Duo,,not in top 5,Poppmaister6000,Maakep,28064250,29838178,,36,17,,19,47.2,,,,,30,60.0
+Duo,,not in top 5,Jorel,Haj,26852904,54437353,,34,16,,18,47.1,,,,,17,58.8
+Duo,,not in top 5,Jorel,Poppmaister6000,26852904,28064250,,30,14,,16,46.7,,,,,27,48.1
+Duo,,not in top 5,Poppmaister6000,Haj,28064250,54437353,,40,18,,22,45.0,,,,,18,66.7
+Duo,,not in top 5,Haj,I'll take you to the candyworks,54437353,81955501,,20,9,,11,45.0,,,,,10,70.0
+Duo,,not in top 5,Maakep,I'll take you to the candyworks,29838178,81955501,,16,7,,9,43.8,,,,,11,81.8
+Duo,,fewer than 10 games,Haj,73FF,54437353,129136138,,7,3,,4,42.9,,,,,1,100.0
+Duo,,not in top 5,Poppmaister6000,I'll take you to the candyworks,28064250,81955501,,22,9,,13,40.9,,,,,9,77.8
+Duo,,not in top 5,bUxU,Poppmaister6000,1089531,28064250,,15,6,,9,40.0,,,,,12,50.0
+Duo,,fewer than 10 games,bUxU,MY_NAME_JEFF_666,1089531,90866054,,5,2,,3,40.0,,,,,10,30.0
+Duo,,fewer than 10 games,Mbar Spirit,Jorel,14247969,26852904,,5,2,,3,40.0,,,,,3,66.7
+Duo,,fewer than 10 games,Poppmaister6000,Clam,28064250,50815396,,5,2,,3,40.0,,,,,2,0.0
+Duo,,not in top 5,Haj,capx,54437353,110849519,,18,7,,11,38.9,,,,,3,33.3
+Duo,,fewer than 10 games,Maakep,Fidel Castro,29838178,80768476,,8,3,,5,37.5,,,,,2,100.0
+Duo,,not in top 5,Mbar Spirit,Poppmaister6000,14247969,28064250,,11,4,,7,36.4,,,,,3,66.7
+Duo,,not in top 5,bUxU,I'll take you to the candyworks,1089531,81955501,,15,5,,10,33.3,,,,,11,72.7
+Duo,,not in top 5,Maakep,capx,29838178,110849519,,12,4,,8,33.3,,,,,1,100.0
+Duo,,fewer than 10 games,Dr. Fornicator the Ammar,capx,67437622,110849519,,6,2,,4,33.3,,,,,,
+Duo,,fewer than 10 games,Haj,Dr. Fornicator the Ammar,54437353,67437622,,6,2,,4,33.3,,,,,,
+Duo,,fewer than 10 games,Jorel,73FF,26852904,129136138,,6,2,,4,33.3,,,,,9,44.4
+Duo,,fewer than 10 games,Poppmaister6000,Dr. Fornicator the Ammar,28064250,67437622,,5,1,,4,20.0,,,,,4,75.0
+Duo,,not in top 5,Poppmaister6000,capx,28064250,110849519,,11,2,,9,18.2,,,,,,
+Duo,,fewer than 10 games,bUxU,Dr. Fornicator the Ammar,1089531,67437622,,1,0,,1,0.0,,,,,,
+Duo,,fewer than 10 games,Dr. Fornicator the Ammar,Fidel Castro,67437622,80768476,,1,0,,1,0.0,,,,,,
+Duo,,fewer than 10 games,Fidel Castro,MY_NAME_JEFF_666,80768476,90866054,,1,0,,1,0.0,,,,,,
+Duo,,fewer than 10 games,I'll take you to the candyworks,73FF,81955501,129136138,,1,0,,1,0.0,,,,,,

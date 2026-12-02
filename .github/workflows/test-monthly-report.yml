@@ -1,7 +1,7 @@
 name: Test monthly lane report
 
 # Manual only: builds the report and posts it to the test Discord server.
-# Nothing is committed; the image is attached to the run as an artifact.
+# Nothing is committed; the image and CSV are attached to the run as an artifact.
 on:
   workflow_dispatch:
     inputs:
@@ -43,10 +43,12 @@ jobs:
           [ -n "$MONTH" ] && args+=(--month "$MONTH")
           python3 scripts/monthly_report.py "${args[@]}"
 
-      - name: Attach image to the run
+      - name: Attach image and CSV to the run
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: lane-report
-          path: reports/*.png
+          path: |
+            reports/*.png
+            reports/*.csv
           if-no-files-found: ignore
