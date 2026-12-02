@@ -57,14 +57,14 @@ jobs:
           fi
           python3 scripts/monthly_report.py "${args[@]}"
 
-      - name: Commit report image and CSV
+      - name: Commit report image and CSVs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/
           if ! git diff --cached --quiet; then
-            # The newest file's name without extension is the month (YYYY-MM)
-            git commit -m "Add lane report $(ls -t reports | head -1 | cut -d. -f1)"
+            # The newest file's name starts with the month (YYYY-MM)
+            git commit -m "Add lane report $(ls -t reports | head -1 | cut -c1-7)"
             git pull --rebase origin main
             git push origin HEAD:main
           fi

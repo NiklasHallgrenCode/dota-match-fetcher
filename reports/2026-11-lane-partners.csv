@@ -1,0 +1,53 @@
+﻿rank,player_1,player_2,lanes,wins,draws,losses,win_rate,usual_lane,stomps,avg_nw_lead_8,last_month_lanes,last_month_win_rate,not_shown_because,account_id_1,account_id_2
+1,Jorel,Poppmaister6000,26,21,0,5,80.8,Safe lane,4,675,19,57.9,,26852904,28064250
+2,Maakep,Haj,7,5,0,2,71.4,Offlane,1,626,2,100.0,,29838178,54437353
+3,Mbar Spirit,Haj,7,5,0,2,71.4,Offlane,0,295,2,50.0,,14247969,54437353
+4,Haj,Dr. Fornicator the Ammar,5,3,0,2,60.0,Offlane,0,405,,,,54437353,67437622
+,Jorel,Haj,3,3,0,0,100.0,Safe lane,0,1070,1,100.0,fewer than 5 lanes,26852904,54437353
+,Poppmaister6000,Maakep,3,3,0,0,100.0,Safe lane,0,698,3,33.3,fewer than 5 lanes,28064250,29838178
+,bUxU,Jorel,2,2,0,0,100.0,Safe lane,1,1903,,,fewer than 5 lanes,1089531,26852904
+,Clam,Haj,2,2,0,0,100.0,Offlane,0,1025,1,0.0,fewer than 5 lanes,50815396,54437353
+,bUxU,Mbar Spirit,1,1,0,0,100.0,Offlane,0,1761,,,fewer than 5 lanes,1089531,14247969
+,bUxU,Haj,1,1,0,0,100.0,Offlane,0,423,,,fewer than 5 lanes,1089531,54437353
+,Clam,73FF,1,1,0,0,100.0,Safe lane,0,632,,,fewer than 5 lanes,50815396,129136138
+,Clam,I'll take you to the candyworks,1,1,0,0,100.0,Offlane,0,1532,,,fewer than 5 lanes,50815396,81955501
+,Haj,Fidel Castro,1,1,0,0,100.0,Offlane,0,251,1,0.0,fewer than 5 lanes,54437353,80768476
+,Jorel,I'll take you to the candyworks,1,1,0,0,100.0,Safe lane,0,282,,,fewer than 5 lanes,26852904,81955501
+,Jorel,capx,1,1,0,0,100.0,Safe lane,0,767,,,fewer than 5 lanes,26852904,110849519
+,Maakep,capx,1,1,0,0,100.0,Safe lane,0,524,,,fewer than 5 lanes,29838178,110849519
+,Mbar Spirit,Poppmaister6000,1,1,0,0,100.0,Offlane,0,537,1,0.0,fewer than 5 lanes,14247969,28064250
+,Haj,73FF,3,2,0,1,66.7,Offlane,0,-456,,,fewer than 5 lanes,54437353,129136138
+,Jorel,Maakep,3,2,0,1,66.7,Safe lane,1,562,4,75.0,fewer than 5 lanes,26852904,29838178
+,Poppmaister6000,capx,3,2,0,1,66.7,Safe lane,0,-69,,,fewer than 5 lanes,28064250,110849519
+,Poppmaister6000,Haj,8,4,0,4,50.0,Offlane,1,429,4,75.0,lane win rate under 51%,28064250,54437353
+,Jorel,73FF,4,2,0,2,50.0,Safe lane,0,206,4,25.0,fewer than 5 lanes; lane win rate under 51%,26852904,129136138
+,Poppmaister6000,Fidel Castro,4,2,0,2,50.0,Safe lane,0,-944,,,fewer than 5 lanes; lane win rate under 51%,28064250,80768476
+,bUxU,I'll take you to the candyworks,2,1,0,1,50.0,Offlane,0,-127,1,100.0,fewer than 5 lanes; lane win rate under 51%,1089531,81955501
+,Fidel Castro,I'll take you to the candyworks,2,1,0,1,50.0,Offlane,0,-636,,,fewer than 5 lanes; lane win rate under 51%,80768476,81955501
+,I'll take you to the candyworks,MY_NAME_JEFF_666,2,1,0,1,50.0,Safe lane,0,72,,,fewer than 5 lanes; lane win rate under 51%,81955501,90866054
+,Jorel,Dr. Fornicator the Ammar,2,1,0,1,50.0,Offlane,0,712,1,0.0,fewer than 5 lanes; lane win rate under 51%,26852904,67437622
+,Jorel,Clam,2,1,0,1,50.0,Safe lane,0,-98,5,100.0,fewer than 5 lanes; lane win rate under 51%,26852904,50815396
+,Maakep,Clam,2,1,0,1,50.0,Safe lane,0,-207,,,fewer than 5 lanes; lane win rate under 51%,29838178,50815396
+,Haj,I'll take you to the candyworks,9,4,0,5,44.4,Offlane,0,-170,8,25.0,lane win rate under 51%,54437353,81955501
+,Mbar Spirit,Maakep,5,2,0,3,40.0,Offlane,0,-98,,,lane win rate under 51%,14247969,29838178
+,Haj,capx,3,1,0,2,33.3,Offlane,0,334,,,fewer than 5 lanes; lane win rate under 51%,54437353,110849519
+,Clam,capx,4,1,0,3,25.0,Safe lane,0,-87,,,fewer than 5 lanes; lane win rate under 51%,50815396,110849519
+,Clam,Fidel Castro,5,1,0,4,20.0,Offlane,0,119,,,lane win rate under 51%,50815396,80768476
+,Maakep,I'll take you to the candyworks,3,0,0,3,0.0,Offlane,0,-899,3,0.0,fewer than 5 lanes; lane win rate under 51%,29838178,81955501
+,Poppmaister6000,I'll take you to the candyworks,3,0,0,3,0.0,Offlane,0,-1054,2,50.0,fewer than 5 lanes; lane win rate under 51%,28064250,81955501
+,Mbar Spirit,I'll take you to the candyworks,2,0,0,2,0.0,Offlane,0,-1042,,,fewer than 5 lanes; lane win rate under 51%,14247969,81955501
+,normalfrog,Haj,2,0,0,2,0.0,Offlane,0,-2174,1,0.0,fewer than 5 lanes; lane win rate under 51%,47283767,54437353
+,bUxU,Maakep,1,0,0,1,0.0,Offlane,0,-42,1,100.0,fewer than 5 lanes; lane win rate under 51%,1089531,29838178
+,bUxU,73FF,1,0,0,1,0.0,Offlane,0,-113,1,0.0,fewer than 5 lanes; lane win rate under 51%,1089531,129136138
+,bUxU,Fidel Castro,1,0,0,1,0.0,Offlane,0,-2426,,,fewer than 5 lanes; lane win rate under 51%,1089531,80768476
+,bUxU,Dr. Fornicator the Ammar,1,0,0,1,0.0,Safe lane,0,-1014,,,fewer than 5 lanes; lane win rate under 51%,1089531,67437622
+,I'll take you to the candyworks,capx,1,0,0,1,0.0,Offlane,0,-953,,,fewer than 5 lanes; lane win rate under 51%,81955501,110849519
+,Jorel,MY_NAME_JEFF_666,1,0,0,1,0.0,Safe lane,0,-568,1,100.0,fewer than 5 lanes; lane win rate under 51%,26852904,90866054
+,Jorel,Fidel Castro,1,0,0,1,0.0,Safe lane,0,-2262,,,fewer than 5 lanes; lane win rate under 51%,26852904,80768476
+,Maakep,MY_NAME_JEFF_666,1,0,0,1,0.0,Offlane,0,-69,,,fewer than 5 lanes; lane win rate under 51%,29838178,90866054
+,Mbar Spirit,Clam,1,0,0,1,0.0,Safe lane,0,-2457,,,fewer than 5 lanes; lane win rate under 51%,14247969,50815396
+,Mbar Spirit,capx,1,0,0,1,0.0,Safe lane,0,-2421,,,fewer than 5 lanes; lane win rate under 51%,14247969,110849519
+,Mbar Spirit,MY_NAME_JEFF_666,1,0,0,1,0.0,Safe lane,0,-388,,,fewer than 5 lanes; lane win rate under 51%,14247969,90866054
+,MY_NAME_JEFF_666,capx,1,0,0,1,0.0,Safe lane,0,-342,,,fewer than 5 lanes; lane win rate under 51%,90866054,110849519
+,Poppmaister6000,Clam,1,0,0,1,0.0,Offlane,0,-510,,,fewer than 5 lanes; lane win rate under 51%,28064250,50815396
+,Poppmaister6000,Dr. Fornicator the Ammar,1,0,0,1,0.0,Offlane,0,-637,2,50.0,fewer than 5 lanes; lane win rate under 51%,28064250,67437622

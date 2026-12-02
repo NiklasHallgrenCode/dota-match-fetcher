@@ -1,8 +1,8 @@
 """Build a monthly lane report image for the tracked accounts and optionally post it to Discord.
 
 The report is an HTML page rendered to PNG with headless Chrome (Playwright). Next to the
-image, a CSV lists every laner, lane partner pair and duo of the month, including those
-below the report's thresholds.
+image, one CSV per section lists every laner, lane partner pair and duo of the month,
+including those below the report's thresholds.
 
 Usage: python3 scripts/monthly_report.py [--month YYYY-MM] [--post] [--no-profiles]
 
@@ -389,66 +389,73 @@ def build_html(month, stats, prev, profiles):
 
 # --- CSV ---
 
-CSV_COLUMNS = ["category", "rank", "not_shown_because", "player_1", "player_2", "account_id_1", "account_id_2",
-               "lanes", "games", "wins", "draws", "losses", "win_rate", "usual_lane", "stomps", "avg_nw_lead_8",
-               "last_month_lanes", "last_month_games", "last_month_win_rate"]
+def csv_tables(stats, prev, profiles):
+    """One table per report section with every laner, lane partner pair or duo, whether or not they made it.
 
-
-def csv_rows(stats, prev, profiles):
-    """One row per laner, lane partner pair and duo, whether or not they made the report.
-
-    Each category lists the ranked rows first, in report order, then the rest by win rate.
+    Each table lists the rows shown in the report first, in report order, then the rest by win rate.
+    Returns {file name suffix: (columns, rows)}.
     """
     def rate(p):
         return "" if p is None else round(p, 1)
 
-    def entry(category, key, ranks, misses):
-        ids = key if isinstance(key, tuple) else (key,)
-        row = {"category": category, "rank": ranks.get(key, ""),
+    def base(key, ranks, misses):
+        row = {"rank": ranks.get(key, ""),
                "not_shown_because": "" if key in ranks else "; ".join(misses) or f"not in top {TOP_N}"}
-        for i, a in enumerate(ids, 1):
-            row[f"player_{i}"] = profiles[a]["name"]
-            row[f"account_id_{i}"] = a
+        if isinstance(key, tuple):
+            for i, a in enumerate(key, 1):
+                row[f"player_{i}"] = profiles[a]["name"]
+                row[f"account_id_{i}"] = a
+        else:
+            row["player"] = profiles[key]["name"]
+            row["account_id"] = key
         return row
 
-    def ordered(rows, size):
+    def ordered(rows, size, name):
         return sorted(rows, key=lambda r: (r["rank"] == "", r["rank"] or 0, r["win_rate"] == "",
-                                           -(r["win_rate"] or 0), -r[size], r["player_1"].lower()))
+                                           -(r["win_rate"] or 0), -r[size], r[name].lower()))
 
-    rows = []
-    for category, table, min_lanes in (("Laner", "laners", LANER_MIN_LANES),
-                                       ("Lane partners", "partners", PARTNER_MIN_LANES)):
+    def lane_table(table, min_lanes, players, ids):
         ranks = {key: i for i, (key, _, _) in enumerate(ranked_lanes(stats[table], min_lanes), 1)}
-        table_rows = []
+        rows = []
         for key, s in stats[table].items():
             last = prev[table].get(key)
-            table_rows.append({
-                **entry(category, key, ranks, lane_shortfalls(s, min_lanes)),
+            rows.append({
+                **base(key, ranks, lane_shortfalls(s, min_lanes)),
                 "lanes": lane_count(s), "wins": s["win"], "draws": s["draw"], "losses": s["loss"],
                 "win_rate": rate(lane_pct(s)), "usual_lane": usual_lane(s), "stomps": s["stomps"],
                 "avg_nw_lead_8": round(s["lead_sum"] / lane_count(s)),
                 "last_month_lanes": lane_count(last) if last else "",
                 "last_month_win_rate": rate(lane_pct(last)) if last else ""})
-        rows += ordered(table_rows, "lanes")
+        columns = ["rank", *players, "lanes", "wins", "draws", "losses", "win_rate", "usual_lane", "stomps",
+                   "avg_nw_lead_8", "last_month_lanes", "last_month_win_rate", "not_shown_because", *ids]
+        return columns, ordered(rows, "lanes", players[0])
 
     ranks = {key: i for i, (key, _, _) in enumerate(ranked_duos(stats["duos"]), 1)}
     duo_rows = []
     for key, s in stats["duos"].items():
         last = prev["duos"].get(key)
         duo_rows.append({
-            **entry("Duo", key, ranks, duo_shortfalls(s)),
+            **base(key, ranks, duo_shortfalls(s)),
             "games": s["games"], "wins": s["wins"], "losses": s["games"] - s["wins"],
             "win_rate": rate(pct(s["wins"], s["games"])),
             "last_month_games": last["games"] if last else "",
             "last_month_win_rate": rate(pct(last["wins"], last["games"])) if last else ""})
-    return rows + ordered(duo_rows, "games")
+    duo_columns = ["rank", "player_1", "player_2", "games", "wins", "losses", "win_rate", "last_month_games",
+                   "last_month_win_rate", "not_shown_because", "account_id_1", "account_id_2"]
+
+    return {
+        "laners": lane_table("laners", LANER_MIN_LANES, ["player"], ["account_id"]),
+        "lane-partners": lane_table("partners", PARTNER_MIN_LANES, ["player_1", "player_2"],
+                                    ["account_id_1", "account_id_2"]),
+        "duos": (duo_columns, ordered(duo_rows, "games", "player_1")),
+    }
 
 
-def write_csv(rows, out):
+def write_csv(columns, rows, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     # utf-8-sig so Excel shows non-ASCII Steam names correctly
     with out.open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=CSV_COLUMNS, restval="")
+        writer = csv.DictWriter(f, fieldnames=columns)
         writer.writeheader()
         writer.writerows(rows)
 
@@ -506,9 +513,10 @@ def main():
     stats = compute(load_matches(args.month), tracked)
     prev = compute(load_matches(previous_month(args.month)), tracked)
     profiles = {a: {"name": str(a), "avatar": None} if args.no_profiles else fetch_profile(a) for a in tracked}
-    table = REPORTS_DIR / f"{args.month}.csv"
-    write_csv(csv_rows(stats, prev, profiles), table)
-    print(f"Wrote {table}")
+    for name, (columns, rows) in csv_tables(stats, prev, profiles).items():
+        table = REPORTS_DIR / f"{args.month}-{name}.csv"
+        write_csv(columns, rows, table)
+        print(f"Wrote {table}")
     out = REPORTS_DIR / f"{args.month}.png"
     render(build_html(args.month, stats, prev, profiles), out)
     print(f"Wrote {out}")

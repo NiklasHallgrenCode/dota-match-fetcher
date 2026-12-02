@@ -1,0 +1,77 @@
+﻿rank,player_1,player_2,games,wins,losses,win_rate,last_month_games,last_month_win_rate,not_shown_because,account_id_1,account_id_2
+1,Clam,Haj,10,7,3,70.0,5,40.0,,50815396,54437353
+2,Mbar Spirit,Clam,11,7,4,63.6,1,0.0,,14247969,50815396
+3,Haj,Fidel Castro,11,7,4,63.6,1,100.0,,54437353,80768476
+4,Jorel,Maakep,28,17,11,60.7,29,58.6,,26852904,29838178
+5,Jorel,Fidel Castro,12,7,5,58.3,2,100.0,,26852904,80768476
+,Jorel,normalfrog,2,2,0,100.0,11,54.5,fewer than 10 games,26852904,47283767
+,Maakep,normalfrog,2,2,0,100.0,9,77.8,fewer than 10 games,29838178,47283767
+,normalfrog,Haj,2,2,0,100.0,4,75.0,fewer than 10 games,47283767,54437353
+,Poppmaister6000,normalfrog,2,2,0,100.0,12,58.3,fewer than 10 games,28064250,47283767
+,Mbar Spirit,MY_NAME_JEFF_666,1,1,0,100.0,,,fewer than 10 games,14247969,90866054
+,MY_NAME_JEFF_666,capx,1,1,0,100.0,,,fewer than 10 games,90866054,110849519
+,Poppmaister6000,73FF,1,1,0,100.0,5,20.0,fewer than 10 games,28064250,129136138
+,Jorel,Dr. Fornicator the Ammar,7,5,2,71.4,6,66.7,fewer than 10 games,26852904,67437622
+,I'll take you to the candyworks,MY_NAME_JEFF_666,6,4,2,66.7,2,50.0,fewer than 10 games,81955501,90866054
+,Jorel,Clam,6,4,2,66.7,6,33.3,fewer than 10 games,26852904,50815396
+,bUxU,capx,3,2,1,66.7,1,100.0,fewer than 10 games,1089531,110849519
+,Dr. Fornicator the Ammar,I'll take you to the candyworks,3,2,1,66.7,,,fewer than 10 games,67437622,81955501
+,Fidel Castro,73FF,3,2,1,66.7,2,100.0,fewer than 10 games,80768476,129136138
+,Clam,Fidel Castro,8,5,3,62.5,,,fewer than 10 games,50815396,80768476
+,Fidel Castro,capx,5,3,2,60.0,,,fewer than 10 games,80768476,110849519
+,Jorel,MY_NAME_JEFF_666,5,3,2,60.0,2,50.0,fewer than 10 games,26852904,90866054
+,Maakep,Dr. Fornicator the Ammar,5,3,2,60.0,5,60.0,fewer than 10 games,29838178,67437622
+,Mbar Spirit,Haj,14,8,6,57.1,2,100.0,not in top 5,14247969,54437353
+,bUxU,Clam,7,4,3,57.1,,,fewer than 10 games,1089531,50815396
+,bUxU,Fidel Castro,7,4,3,57.1,,,fewer than 10 games,1089531,80768476
+,Clam,capx,7,4,3,57.1,2,0.0,fewer than 10 games,50815396,110849519
+,Jorel,capx,7,4,3,57.1,3,33.3,fewer than 10 games,26852904,110849519
+,bUxU,Maakep,16,9,7,56.2,12,58.3,not in top 5,1089531,29838178
+,bUxU,Haj,18,10,8,55.6,6,66.7,not in top 5,1089531,54437353
+,Fidel Castro,I'll take you to the candyworks,9,5,4,55.6,,,fewer than 10 games,80768476,81955501
+,Maakep,Haj,38,21,17,55.3,20,70.0,not in top 5,29838178,54437353
+,Poppmaister6000,Fidel Castro,11,6,5,54.5,,,not in top 5,28064250,80768476
+,Mbar Spirit,Maakep,17,9,8,52.9,3,66.7,not in top 5,14247969,29838178
+,Jorel,I'll take you to the candyworks,20,10,10,50.0,10,70.0,not in top 5,26852904,81955501
+,Maakep,Clam,12,6,6,50.0,4,50.0,not in top 5,29838178,50815396
+,I'll take you to the candyworks,capx,8,4,4,50.0,2,0.0,fewer than 10 games,81955501,110849519
+,bUxU,73FF,6,3,3,50.0,3,33.3,fewer than 10 games,1089531,129136138
+,bUxU,Mbar Spirit,6,3,3,50.0,,,fewer than 10 games,1089531,14247969
+,Clam,I'll take you to the candyworks,6,3,3,50.0,4,50.0,fewer than 10 games,50815396,81955501
+,Maakep,MY_NAME_JEFF_666,4,2,2,50.0,,,fewer than 10 games,29838178,90866054
+,Maakep,73FF,4,2,2,50.0,7,57.1,fewer than 10 games,29838178,129136138
+,Mbar Spirit,I'll take you to the candyworks,4,2,2,50.0,,,fewer than 10 games,14247969,81955501
+,Mbar Spirit,capx,4,2,2,50.0,,,fewer than 10 games,14247969,110849519
+,capx,73FF,2,1,1,50.0,,,fewer than 10 games,110849519,129136138
+,Clam,73FF,2,1,1,50.0,,,fewer than 10 games,50815396,129136138
+,Dr. Fornicator the Ammar,MY_NAME_JEFF_666,2,1,1,50.0,,,fewer than 10 games,67437622,90866054
+,Haj,MY_NAME_JEFF_666,2,1,1,50.0,,,fewer than 10 games,54437353,90866054
+,Mbar Spirit,Fidel Castro,2,1,1,50.0,,,fewer than 10 games,14247969,80768476
+,Poppmaister6000,MY_NAME_JEFF_666,2,1,1,50.0,1,0.0,fewer than 10 games,28064250,90866054
+,bUxU,Jorel,21,10,11,47.6,12,58.3,not in top 5,1089531,26852904
+,Poppmaister6000,Maakep,36,17,19,47.2,30,60.0,not in top 5,28064250,29838178
+,Jorel,Haj,34,16,18,47.1,17,58.8,not in top 5,26852904,54437353
+,Jorel,Poppmaister6000,30,14,16,46.7,27,48.1,not in top 5,26852904,28064250
+,Poppmaister6000,Haj,40,18,22,45.0,18,66.7,not in top 5,28064250,54437353
+,Haj,I'll take you to the candyworks,20,9,11,45.0,10,70.0,not in top 5,54437353,81955501
+,Maakep,I'll take you to the candyworks,16,7,9,43.8,11,81.8,not in top 5,29838178,81955501
+,Haj,73FF,7,3,4,42.9,1,100.0,fewer than 10 games,54437353,129136138
+,Poppmaister6000,I'll take you to the candyworks,22,9,13,40.9,9,77.8,not in top 5,28064250,81955501
+,bUxU,Poppmaister6000,15,6,9,40.0,12,50.0,not in top 5,1089531,28064250
+,bUxU,MY_NAME_JEFF_666,5,2,3,40.0,10,30.0,fewer than 10 games,1089531,90866054
+,Mbar Spirit,Jorel,5,2,3,40.0,3,66.7,fewer than 10 games,14247969,26852904
+,Poppmaister6000,Clam,5,2,3,40.0,2,0.0,fewer than 10 games,28064250,50815396
+,Haj,capx,18,7,11,38.9,3,33.3,not in top 5,54437353,110849519
+,Maakep,Fidel Castro,8,3,5,37.5,2,100.0,fewer than 10 games,29838178,80768476
+,Mbar Spirit,Poppmaister6000,11,4,7,36.4,3,66.7,not in top 5,14247969,28064250
+,bUxU,I'll take you to the candyworks,15,5,10,33.3,11,72.7,not in top 5,1089531,81955501
+,Maakep,capx,12,4,8,33.3,1,100.0,not in top 5,29838178,110849519
+,Dr. Fornicator the Ammar,capx,6,2,4,33.3,,,fewer than 10 games,67437622,110849519
+,Haj,Dr. Fornicator the Ammar,6,2,4,33.3,,,fewer than 10 games,54437353,67437622
+,Jorel,73FF,6,2,4,33.3,9,44.4,fewer than 10 games,26852904,129136138
+,Poppmaister6000,Dr. Fornicator the Ammar,5,1,4,20.0,4,75.0,fewer than 10 games,28064250,67437622
+,Poppmaister6000,capx,11,2,9,18.2,,,not in top 5,28064250,110849519
+,bUxU,Dr. Fornicator the Ammar,1,0,1,0.0,,,fewer than 10 games,1089531,67437622
+,Dr. Fornicator the Ammar,Fidel Castro,1,0,1,0.0,,,fewer than 10 games,67437622,80768476
+,Fidel Castro,MY_NAME_JEFF_666,1,0,1,0.0,,,fewer than 10 games,80768476,90866054
+,I'll take you to the candyworks,73FF,1,0,1,0.0,,,fewer than 10 games,81955501,129136138

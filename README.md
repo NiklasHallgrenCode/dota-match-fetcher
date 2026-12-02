@@ -47,16 +47,21 @@ At 10:48 UTC on the 1st of every month (11:48 Stockholm time in winter, 12:48 in
 - **Best duos:** game win rate of two tracked players on the same team.
 - Changes vs. the month before in percentage points; "new" when there wasn't enough data that month.
 
-It also saves `reports/<YYYY-MM>.csv` with every tracked player, lane partner pair and duo of the month, including those that don't meet the minimum lanes/games or win rate. It isn't posted to Discord. One row each, grouped by `category` (`Laner`, `Lane partners`, `Duo`), with the ones in the image first:
+It also saves one CSV per section with everyone, including those that don't meet the minimum lanes/games or win rate (not posted to Discord):
+
+- `reports/<YYYY-MM>-laners.csv`: every tracked player.
+- `reports/<YYYY-MM>-lane-partners.csv`: every pair of tracked players who shared a lane.
+- `reports/<YYYY-MM>-duos.csv`: every pair of tracked players who played on the same team.
+
+The ones in the image come first, in the same order, then the rest by win rate. Columns:
 
 - `rank`: position in the image; empty if not shown, with the reason in `not_shown_because` (e.g. "fewer than 20 lanes", "lane win rate under 51%", "not in top 5").
-- `player_1`, `player_2`, `account_id_1`, `account_id_2`: `player_2` is empty for laners.
-- `lanes` (laners, lane partners) or `games` (duos), then `wins`, `draws`, `losses` and `win_rate` (lanes: draws not counted; duos: games).
-- Laners and lane partners only: `usual_lane`, `stomps` and `avg_nw_lead_8` (NW@8).
+- `lanes` or `games`, `wins`, `draws` (lanes only), `losses` and `win_rate` (lanes: draws not counted).
+- Laners and lane partners: `usual_lane`, `stomps` and `avg_nw_lead_8` (NW@8).
 - `last_month_lanes` / `last_month_games` and `last_month_win_rate`: the month before, whatever the sample size (the image shows "new" below the minimum).
 
 Names and avatars are the players' current Steam profiles (via OpenDota). The page is built as HTML and screenshotted with headless Chrome. Thresholds (minimum lanes/games, 51%+, stomp = lane won by 2,000+) are constants at the top of [`scripts/monthly_report.py`](scripts/monthly_report.py).
 
 - Needs a `DISCORD_WEBHOOK_URL` repository secret (Discord channel → Edit Channel → Integrations → Webhooks → New Webhook → Copy Webhook URL).
-- Run it by hand from **Actions → Monthly lane report → Run workflow**; pick a month, or untick "Post to Discord" to only save the image and CSV.
-- **Test monthly lane report** (manual only) posts to a test server instead, using the `DISCORD_WEBHOOK_URL_TEST` secret. It doesn't commit anything; the image and CSV are attached to the run.
+- Run it by hand from **Actions → Monthly lane report → Run workflow**; pick a month, or untick "Post to Discord" to only save the image and CSVs.
+- **Test monthly lane report** (manual only) posts to a test server instead, using the `DISCORD_WEBHOOK_URL_TEST` secret. It doesn't commit anything; the image and CSVs are attached to the run.
