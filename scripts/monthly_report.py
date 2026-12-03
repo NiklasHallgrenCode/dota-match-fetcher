@@ -417,8 +417,8 @@ def build_html(month, stats, prev, profiles):
 def csv_tables(stats, prev, profiles):
     """One table per report section with every laner, lane partner pair or duo, whether or not they made it.
 
-    Each table lists the rows shown in the report first, in report order, then the rest: laners (one row
-    per player and role) by player and role, lane partners and duos by win rate.
+    Each table lists the rows shown in the report first, in report order, then the rest by win rate
+    (then sample size). Laners get one row per player and role.
     Returns {file name suffix: (columns, rows)}.
     """
     def rate(p):
@@ -485,12 +485,11 @@ def csv_tables(stats, prev, profiles):
             "win_rate": rate(lane_pct(s)), "stomps": s["stomps"], "avg_nw_lead_8": round(s["lead_sum"] / lane_count(s)),
             "last_month_lanes": lane_count(last) if last else "",
             "last_month_win_rate": rate(lane_pct(last)) if last else ""})
-    role_rows.sort(key=lambda r: (r["rank"] == "", r["rank"] or 0, r["player"].lower(), r["role"]))
     role_columns = ["rank", "player", "role", "best_role", "lanes", "wins", "draws", "losses", "win_rate", "stomps",
                     "avg_nw_lead_8", "last_month_lanes", "last_month_win_rate", "not_shown_because", "account_id"]
 
     return {
-        "laners": (role_columns, role_rows),
+        "laners": (role_columns, ordered(role_rows, "lanes", "player")),
         "lane-partners": lane_table("partners", PARTNER_MIN_LANES, ["player_1", "player_2"],
                                     ["account_id_1", "account_id_2"]),
         "duos": (duo_columns, ordered(duo_rows, "games", "player_1")),

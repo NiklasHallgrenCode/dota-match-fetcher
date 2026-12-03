@@ -53,7 +53,7 @@ It also saves one CSV per section with everyone, including those that don't meet
 - `reports/<YYYY-MM>-lane-partners.csv`: every pair of tracked players who shared a lane.
 - `reports/<YYYY-MM>-duos.csv`: every pair of tracked players who played on the same team.
 
-The ones in the image come first, in the same order, then the rest (laners by player and role, the others by win rate). Columns:
+The ones in the image come first, in the same order, then everyone else by win rate (highest first; ties by most lanes/games), whether or not they meet the minimums. Columns:
 
 - `rank`: position in the image; empty if not shown, with the reason in `not_shown_because` (e.g. "fewer than 15 lanes", "lane win rate under 51%", "pos 3 has a better win rate", "not in top 5").
 - `lanes` or `games`, `wins`, `draws` (lanes only), `losses` and `win_rate` (lanes: draws not counted).
