@@ -1,7 +1,7 @@
 """Build a monthly lane report image for the tracked accounts and optionally post it to Discord.
 
 The report is an HTML page rendered to PNG with headless Chrome (Playwright). Next to the
-image, one CSV per section lists every laner, lane partner pair and duo of the month,
+image, one CSV per section lists every laner (per role), lane partner pair and duo of the month,
 including those below the report's thresholds.
 
 Usage: python3 scripts/monthly_report.py [--month YYYY-MM] [--post] [--no-profiles]
@@ -31,8 +31,9 @@ HEADERS = {"User-Agent": "dota-match-fetcher (GitHub Actions)"}
 DRAW_MAX = 0
 # A lane won by at least this much net worth at 8:00 counts as a stomp
 STOMP_LEAD = 2000
-# Rankings: minimum sample sizes and lane win rate to be listed, and how many to show
-LANER_MIN_LANES = 20
+# Rankings: minimum sample sizes and lane win rate to be listed, and how many to show.
+# Top laners use each player's best role, with at least LANER_MIN_LANES lanes in it.
+LANER_MIN_LANES = 15
 PARTNER_MIN_LANES = 5
 MIN_LANE_WIN_PCT = 51
 DUO_MIN_GAMES = 10
@@ -96,7 +97,7 @@ def lane_winner(lane):
 
 def compute(matches, tracked):
     """All statistics for one month."""
-    laners = defaultdict(new_lane_stats)
+    roles = defaultdict(new_lane_stats)  # (account_id, role)
     partners = defaultdict(new_lane_stats)
     duos = defaultdict(lambda: {"games": 0, "wins": 0})
     header = {"matches": len(matches), "group_games": 0, "group_wins": 0, "lane_win": 0, "lane_loss": 0,
@@ -120,7 +121,8 @@ def compute(matches, tracked):
 
         for p in ours:
             if p["lane"] in ("top", "mid", "bot") and lane_result(p):
-                add_lane(laners[p["account_id"]], lane_result(p), lead_for(p), LANE_TYPES[(p["team"], p["lane"])])
+                add_lane(roles[(p["account_id"], p["role"])], lane_result(p), lead_for(p),
+                         LANE_TYPES[(p["team"], p["lane"])])
         for a, b in itertools.combinations(ours, 2):
             if a["team"] != b["team"]:
                 continue
@@ -146,7 +148,7 @@ def compute(matches, tracked):
             header["lane_win" if winner == team else "lane_loss"] += 1
             header[f"{key}_games"] += 1
             header[f"{key}_wins"] += won(team)
-    return {"header": header, "laners": laners, "partners": partners, "duos": duos}
+    return {"header": header, "roles": roles, "partners": partners, "duos": duos}
 
 
 def lane_shortfalls(s, min_lanes):
@@ -164,6 +166,27 @@ def lane_shortfalls(s, min_lanes):
 
 def duo_shortfalls(s):
     return [f"fewer than {DUO_MIN_GAMES} games"] if s["games"] < DUO_MIN_GAMES else []
+
+
+def best_roles(roles):
+    """Each player's best role: the highest lane win rate among roles with at least LANER_MIN_LANES lanes.
+
+    Ties go to the role with more lanes won or lost, then the lower role number.
+    """
+    best = {}
+    for (a, role), s in roles.items():
+        p = lane_pct(s)
+        if lane_count(s) < LANER_MIN_LANES or p is None:
+            continue
+        rank = (p, s["win"] + s["loss"], -role)
+        if a not in best or rank > best[a][0]:
+            best[a] = (rank, role)
+    return {a: role for a, (_, role) in best.items()}
+
+
+def best_role_stats(roles):
+    """{(account_id, role): stats} for each player's best role."""
+    return {(a, role): roles[(a, role)] for a, role in best_roles(roles).items()}
 
 
 def ranked_lanes(stats, min_lanes):
@@ -226,8 +249,8 @@ def bar_html(win, draw, loss):
     return f'<div class="bar">{segs}</div>' if segs else ""
 
 
-def lane_detail(s):
-    lane_type = usual_lane(s)
+def lane_detail(s, label=None):
+    lane_type = label or usual_lane(s)
     stomps = f' · {s["stomps"]} stomp{"" if s["stomps"] == 1 else "s"}' if s["stomps"] else ""
     lead = s["lead_sum"] / lane_count(s)
     cls = "pos" if lead > 0 else "neg" if lead < 0 else ""
@@ -280,10 +303,12 @@ def build_html(month, stats, prev, profiles):
         (f'{fmt(pct(h["won_lane_wins"], h["won_lane_games"]))} / '
          f'{fmt(pct(h["lost_lane_wins"], h["lost_lane_games"]))}', "Win after lane won / lost"),
     ]
+    # Trend: the same role last month, if it had enough lanes then
     laner_rows = "".join(
-        row_html(i, avatar_html(profiles[a]), name(a), lane_detail(s), bar_html(s["win"], s["draw"], s["loss"]),
-                 p, trend_html(p, prev_lane_pct("laners", a, LANER_MIN_LANES), prev_label))
-        for i, (a, s, p) in enumerate(ranked_lanes(stats["laners"], LANER_MIN_LANES), 1))
+        row_html(i, avatar_html(profiles[a]), name(a), lane_detail(s, f"Pos {role}"),
+                 bar_html(s["win"], s["draw"], s["loss"]),
+                 p, trend_html(p, prev_lane_pct("roles", (a, role), LANER_MIN_LANES), prev_label))
+        for i, ((a, role), s, p) in enumerate(ranked_lanes(best_role_stats(stats["roles"]), LANER_MIN_LANES), 1))
     partner_rows = "".join(
         row_html(i, avatar_html(profiles[a]) + avatar_html(profiles[b]), f"{name(a)} + {name(b)}",
                  lane_detail(s), bar_html(s["win"], s["draw"], s["loss"]),
@@ -362,8 +387,8 @@ def build_html(month, stats, prev, profiles):
   </header>
   <div class="grid">
     <section class="card">
-      <div class="card-head"><h2>Top laners</h2><span class="rule">{MIN_LANE_WIN_PCT}%+ · min {LANER_MIN_LANES} lanes</span></div>
-      <div class="sub">Lanes won vs. lost (win–draw–loss, draws not counted)</div>
+      <div class="card-head"><h2>Top laners</h2><span class="rule">{MIN_LANE_WIN_PCT}%+ · min {LANER_MIN_LANES} lanes in role</span></div>
+      <div class="sub">Each player's best role · win–draw–loss, draws not counted</div>
       {laner_rows or empty}
     </section>
     <section class="card">
@@ -392,15 +417,16 @@ def build_html(month, stats, prev, profiles):
 def csv_tables(stats, prev, profiles):
     """One table per report section with every laner, lane partner pair or duo, whether or not they made it.
 
-    Each table lists the rows shown in the report first, in report order, then the rest by win rate.
+    Each table lists the rows shown in the report first, in report order, then the rest: laners (one row
+    per player and role) by player and role, lane partners and duos by win rate.
     Returns {file name suffix: (columns, rows)}.
     """
     def rate(p):
         return "" if p is None else round(p, 1)
 
-    def base(key, ranks, misses):
-        row = {"rank": ranks.get(key, ""),
-               "not_shown_because": "" if key in ranks else "; ".join(misses) or f"not in top {TOP_N}"}
+    def base(key, rank, misses):
+        """rank in the report (None if not shown), the players, and why not shown."""
+        row = {"rank": rank or "", "not_shown_because": "" if rank else "; ".join(misses) or f"not in top {TOP_N}"}
         if isinstance(key, tuple):
             for i, a in enumerate(key, 1):
                 row[f"player_{i}"] = profiles[a]["name"]
@@ -420,7 +446,7 @@ def csv_tables(stats, prev, profiles):
         for key, s in stats[table].items():
             last = prev[table].get(key)
             rows.append({
-                **base(key, ranks, lane_shortfalls(s, min_lanes)),
+                **base(key, ranks.get(key), lane_shortfalls(s, min_lanes)),
                 "lanes": lane_count(s), "wins": s["win"], "draws": s["draw"], "losses": s["loss"],
                 "win_rate": rate(lane_pct(s)), "usual_lane": usual_lane(s), "stomps": s["stomps"],
                 "avg_nw_lead_8": round(s["lead_sum"] / lane_count(s)),
@@ -435,7 +461,7 @@ def csv_tables(stats, prev, profiles):
     for key, s in stats["duos"].items():
         last = prev["duos"].get(key)
         duo_rows.append({
-            **base(key, ranks, duo_shortfalls(s)),
+            **base(key, ranks.get(key), duo_shortfalls(s)),
             "games": s["games"], "wins": s["wins"], "losses": s["games"] - s["wins"],
             "win_rate": rate(pct(s["wins"], s["games"])),
             "last_month_games": last["games"] if last else "",
@@ -443,8 +469,28 @@ def csv_tables(stats, prev, profiles):
     duo_columns = ["rank", "player_1", "player_2", "games", "wins", "losses", "win_rate", "last_month_games",
                    "last_month_win_rate", "not_shown_because", "account_id_1", "account_id_2"]
 
+    best = best_roles(stats["roles"])
+    ranks = {key: i for i, (key, _, _) in
+             enumerate(ranked_lanes(best_role_stats(stats["roles"]), LANER_MIN_LANES), 1)}
+    role_rows = []
+    for (a, role), s in stats["roles"].items():
+        last = prev["roles"].get((a, role))
+        misses = lane_shortfalls(s, LANER_MIN_LANES)
+        if lane_count(s) >= LANER_MIN_LANES and best.get(a) != role:
+            misses.append(f"pos {best[a]} has a better win rate")
+        role_rows.append({
+            **base(a, ranks.get((a, role)), misses),
+            "role": role, "best_role": "yes" if best.get(a) == role else "",
+            "lanes": lane_count(s), "wins": s["win"], "draws": s["draw"], "losses": s["loss"],
+            "win_rate": rate(lane_pct(s)), "stomps": s["stomps"], "avg_nw_lead_8": round(s["lead_sum"] / lane_count(s)),
+            "last_month_lanes": lane_count(last) if last else "",
+            "last_month_win_rate": rate(lane_pct(last)) if last else ""})
+    role_rows.sort(key=lambda r: (r["rank"] == "", r["rank"] or 0, r["player"].lower(), r["role"]))
+    role_columns = ["rank", "player", "role", "best_role", "lanes", "wins", "draws", "losses", "win_rate", "stomps",
+                    "avg_nw_lead_8", "last_month_lanes", "last_month_win_rate", "not_shown_because", "account_id"]
+
     return {
-        "laners": lane_table("laners", LANER_MIN_LANES, ["player"], ["account_id"]),
+        "laners": (role_columns, role_rows),
         "lane-partners": lane_table("partners", PARTNER_MIN_LANES, ["player_1", "player_2"],
                                     ["account_id_1", "account_id_2"]),
         "duos": (duo_columns, ordered(duo_rows, "games", "player_1")),

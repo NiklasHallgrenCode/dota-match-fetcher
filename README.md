@@ -42,22 +42,22 @@ These are constants at the top of `scripts/analyze.py` and easy to change, excep
 At 10:48 UTC on the 1st of every month (11:48 Stockholm time in winter, 12:48 in summer), [`monthly-report.yml`](.github/workflows/monthly-report.yml) posts a lane report image for the previous month to Discord, and saves it to `reports/<YYYY-MM>.png`:
 
 - **Header:** matches, the group's game win rate and lane win rate, and game win rate after winning / losing the lane.
-- **Top laners:** tracked players by lane win rate (draws not counted), with their usual lane, W-D-L, stomps and average lane net worth lead at 8:00 (NW@8).
+- **Top laners:** each tracked player's best role (pos 1-5): the role with the highest lane win rate among those they played at least 15 lanes in. Ranked by that role's lane win rate (draws not counted), with its W-D-L, stomps and average lane net worth lead at 8:00 (NW@8); other roles don't count. The change vs. last month compares the same role.
 - **Top lane partners:** the same for two tracked players sharing a lane.
 - **Best duos:** game win rate of two tracked players on the same team.
 - Changes vs. the month before in percentage points; "new" when there wasn't enough data that month.
 
 It also saves one CSV per section with everyone, including those that don't meet the minimum lanes/games or win rate (not posted to Discord):
 
-- `reports/<YYYY-MM>-laners.csv`: every tracked player.
+- `reports/<YYYY-MM>-laners.csv`: every tracked player, one row per role they played (`role`), with their best role marked in `best_role`.
 - `reports/<YYYY-MM>-lane-partners.csv`: every pair of tracked players who shared a lane.
 - `reports/<YYYY-MM>-duos.csv`: every pair of tracked players who played on the same team.
 
-The ones in the image come first, in the same order, then the rest by win rate. Columns:
+The ones in the image come first, in the same order, then the rest (laners by player and role, the others by win rate). Columns:
 
-- `rank`: position in the image; empty if not shown, with the reason in `not_shown_because` (e.g. "fewer than 20 lanes", "lane win rate under 51%", "not in top 5").
+- `rank`: position in the image; empty if not shown, with the reason in `not_shown_because` (e.g. "fewer than 15 lanes", "lane win rate under 51%", "pos 3 has a better win rate", "not in top 5").
 - `lanes` or `games`, `wins`, `draws` (lanes only), `losses` and `win_rate` (lanes: draws not counted).
-- Laners and lane partners: `usual_lane`, `stomps` and `avg_nw_lead_8` (NW@8).
+- Laners and lane partners: `stomps` and `avg_nw_lead_8` (NW@8); lane partners also `usual_lane`.
 - `last_month_lanes` / `last_month_games` and `last_month_win_rate`: the month before, whatever the sample size (the image shows "new" below the minimum).
 
 Names and avatars are the players' current Steam profiles (via OpenDota). The page is built as HTML and screenshotted with headless Chrome. Thresholds (minimum lanes/games, 51%+, stomp = lane won by 2,000+) are constants at the top of [`scripts/monthly_report.py`](scripts/monthly_report.py).
