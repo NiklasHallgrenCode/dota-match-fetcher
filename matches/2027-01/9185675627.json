@@ -1,0 +1,210 @@
+{
+  "match_id": 9185675627,
+  "start_time": 1798827316,
+  "game_mode": 22,
+  "radiant_win": true,
+  "standard_lanes": true,
+  "lanes": {
+    "top": {
+      "radiant": {
+        "account_ids": [
+          14247969,
+          67437622
+        ],
+        "roles": [
+          3,
+          4
+        ],
+        "networth_8min": 4931
+      },
+      "dire": {
+        "account_ids": [
+          155352506,
+          80162049
+        ],
+        "roles": [
+          1,
+          5
+        ],
+        "networth_8min": 4395
+      },
+      "radiant_lead": 536
+    },
+    "mid": {
+      "radiant": {
+        "account_ids": [
+          110849519
+        ],
+        "roles": [
+          2
+        ],
+        "networth_8min": 3570
+      },
+      "dire": {
+        "account_ids": [
+          112448903
+        ],
+        "roles": [
+          2
+        ],
+        "networth_8min": 2890
+      },
+      "radiant_lead": 680
+    },
+    "bot": {
+      "radiant": {
+        "account_ids": [
+          129136138,
+          50815396
+        ],
+        "roles": [
+          1,
+          5
+        ],
+        "networth_8min": 4868
+      },
+      "dire": {
+        "account_ids": [
+          230962899,
+          100707534
+        ],
+        "roles": [
+          3,
+          4
+        ],
+        "networth_8min": 4301
+      },
+      "radiant_lead": 567
+    }
+  },
+  "players": [
+    {
+      "account_id": 110849519,
+      "team": "radiant",
+      "hero_id": 129,
+      "hero": "mars",
+      "lane": "mid",
+      "lane_time_share": 0.95,
+      "role": 2,
+      "networth_8min": 3570,
+      "gold_8min": 3120,
+      "last_hits_8min": 51
+    },
+    {
+      "account_id": 14247969,
+      "team": "radiant",
+      "hero_id": 38,
+      "hero": "beastmaster",
+      "lane": "top",
+      "lane_time_share": 1.0,
+      "role": 4,
+      "networth_8min": 1919,
+      "gold_8min": 1776,
+      "last_hits_8min": 2
+    },
+    {
+      "account_id": 67437622,
+      "team": "radiant",
+      "hero_id": 150,
+      "hero": "bex",
+      "lane": "top",
+      "lane_time_share": 1.0,
+      "role": 3,
+      "networth_8min": 3012,
+      "gold_8min": 2772,
+      "last_hits_8min": 40
+    },
+    {
+      "account_id": 129136138,
+      "team": "radiant",
+      "hero_id": 6,
+      "hero": "drow_ranger",
+      "lane": "bot",
+      "lane_time_share": 1.0,
+      "role": 1,
+      "networth_8min": 2942,
+      "gold_8min": 2652,
+      "last_hits_8min": 31
+    },
+    {
+      "account_id": 50815396,
+      "team": "radiant",
+      "hero_id": 75,
+      "hero": "silencer",
+      "lane": "bot",
+      "lane_time_share": 1.0,
+      "role": 5,
+      "networth_8min": 1926,
+      "gold_8min": 1825,
+      "last_hits_8min": 9
+    },
+    {
+      "account_id": 155352506,
+      "team": "dire",
+      "hero_id": 64,
+      "hero": "jakiro",
+      "lane": "top",
+      "lane_time_share": 0.99,
+      "role": 5,
+      "networth_8min": 1388,
+      "gold_8min": 1248,
+      "last_hits_8min": 7
+    },
+    {
+      "account_id": 230962899,
+      "team": "dire",
+      "hero_id": 99,
+      "hero": "bristleback",
+      "lane": "bot",
+      "lane_time_share": 1.0,
+      "role": 3,
+      "networth_8min": 2640,
+      "gold_8min": 2268,
+      "last_hits_8min": 33
+    },
+    {
+      "account_id": 112448903,
+      "team": "dire",
+      "hero_id": 107,
+      "hero": "earth_spirit",
+      "lane": "mid",
+      "lane_time_share": 0.94,
+      "role": 2,
+      "networth_8min": 2890,
+      "gold_8min": 2445,
+      "last_hits_8min": 37
+    },
+    {
+      "account_id": 80162049,
+      "team": "dire",
+      "hero_id": 114,
+      "hero": "monkey_king",
+      "lane": "top",
+      "lane_time_share": 1.0,
+      "role": 1,
+      "networth_8min": 3007,
+      "gold_8min": 2664,
+      "last_hits_8min": 38
+    },
+    {
+      "account_id": 100707534,
+      "team": "dire",
+      "hero_id": 9,
+      "hero": "mirana",
+      "lane": "bot",
+      "lane_time_share": 0.97,
+      "role": 4,
+      "networth_8min": 1661,
+      "gold_8min": 1405,
+      "last_hits_8min": 11
+    }
+  ],
+  "duration": 3174,
+  "tracked_account_ids": [
+    14247969,
+    50815396,
+    67437622,
+    110849519,
+    129136138
+  ]
+}
